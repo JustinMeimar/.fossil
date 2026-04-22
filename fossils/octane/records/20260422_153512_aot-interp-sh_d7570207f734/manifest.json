@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-04-22T15:35:12",
+  "fossil": "octane",
+  "project": "spidermonkey",
+  "command": "cd js/src/octane && taskset -c 2 ../../.././jsshell --no-ion --no-baseline --blinterp-eager --aot-interp --aot-selfhosted --cache-ir-stubs=off -f run.js",
+  "description": "Octane 2.0 steady-state JS throughput",
+  "iterations": 2,
+  "variant": "aot-interp-sh",
+  "git": {
+    "commit": "d7570207f734",
+    "branch": "justin/aot-ics-rebase"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "performance",
+    "boost": false
+  },
+  "kernel": "7.0.0"
+}
