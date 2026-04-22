@@ -1,0 +1,58 @@
+{
+  "observations": [
+    {
+      "exit_code": 0,
+      "iteration": 1,
+      "stderr": [],
+      "stdout": [
+        "Richards: 743",
+        "DeltaBlue: 879",
+        "Crypto: 833",
+        "RayTrace: 1688",
+        "EarleyBoyer: 2557",
+        "RegExp: 1396",
+        "Splay: 4686",
+        "SplayLatency: 10747",
+        "NavierStokes: 1417",
+        "PdfJS: 5131",
+        "Mandreel: 373",
+        "MandreelLatency: 2018",
+        "Gameboy: 5311",
+        "CodeLoad: 28460",
+        "Box2D: 4006",
+        "zlib: 76830",
+        "Typescript: 10862",
+        "----",
+        "Score (version 9): 3231"
+      ],
+      "wall_time_us": 71879068
+    },
+    {
+      "exit_code": 0,
+      "iteration": 2,
+      "stderr": [],
+      "stdout": [
+        "Richards: 767",
+        "DeltaBlue: 909",
+        "Crypto: 825",
+        "RayTrace: 1758",
+        "EarleyBoyer: 2765",
+        "RegExp: 1425",
+        "Splay: 4549",
+        "SplayLatency: 10326",
+        "NavierStokes: 1608",
+        "PdfJS: 5473",
+        "Mandreel: 383",
+        "MandreelLatency: 2078",
+        "Gameboy: 5197",
+        "CodeLoad: 28675",
+        "Box2D: 3846",
+        "zlib: 76753",
+        "Typescript: 10709",
+        "----",
+        "Score (version 9): 3289"
+      ],
+      "wall_time_us": 71436191
+    }
+  ]
+}
