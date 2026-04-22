@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-04-22T13:42:21",
+  "fossil": "octane",
+  "project": "spidermonkey",
+  "command": "echo score: 1000",
+  "description": "Octane 2.0 steady-state JS throughput",
+  "iterations": 1,
+  "tag": "test",
+  "git": {
+    "commit": "abeab8d",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
