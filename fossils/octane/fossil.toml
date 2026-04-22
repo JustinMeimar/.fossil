@@ -1,0 +1,11 @@
+name = "octane"
+description = "Octane 2.0 steady-state JS throughput"
+default_iterations = 2
+analyze = "parse_octane.py"
+
+[variants]
+vm-only = ["cd", "js/src/octane", "&&", "taskset", "-c", "2", "../../.././jsshell", "--no-jit-backend", "-f", "run.js"]
+aot-interp = ["cd", "js/src/octane", "&&", "taskset", "-c", "2", "../../.././jsshell", "--no-ion", "--no-baseline", "--blinterp-eager", "--aot-interp", "--cache-ir-stubs=off", "-f", "run.js"]
+aot-interp-ics = ["cd", "js/src/octane", "&&", "taskset", "-c", "2", "../../.././jsshell", "--no-ion", "--no-baseline", "--blinterp-eager", "--aot-interp", "--enforce-aot-ics", "-f", "run.js"]
+aot-interp-sh = ["cd", "js/src/octane", "&&", "taskset", "-c", "2", "../../.././jsshell", "--no-ion", "--no-baseline", "--blinterp-eager", "--aot-interp", "--aot-selfhosted", "--cache-ir-stubs=off", "-f", "run.js"]
+aot-interp-sh-ics = ["cd", "js/src/octane", "&&", "taskset", "-c", "2", "../../.././jsshell", "--no-ion", "--no-baseline", "--blinterp-eager", "--aot-bl", "--enforce-aot-ics", "-f", "run.js"]
