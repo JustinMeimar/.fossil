@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-04-23T13:09:44",
+  "fossil": "jit-test",
+  "project": "spidermonkey",
+  "command": "cd js/src && python3 ./jit-test/jit_test.py --format=automation --args=--aot-bl ../../jsshell",
+  "description": "SpiderMonkey jit-test suite pass/fail regression tracking",
+  "iterations": 1,
+  "variant": "aot-bl",
+  "git": {
+    "commit": "89c3a7fedf35",
+    "branch": "justin/aot-ics-rebase"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}

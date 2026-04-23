@@ -1,0 +1,13 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 4041,
+      "exit_code": 1,
+      "stdout": [],
+      "stderr": [
+        "sh: line 1: cd: js/src: No such file or directory"
+      ]
+    }
+  ]
+}
