@@ -1,0 +1,17 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 73665006,
+      "exit_code": 2,
+      "stdout": [
+        "Exit code: -11",
+        "FAIL - ion/recover-objects.js",
+        "FAILURES:",
+        "    --ion-pruning=on --fast-warmup --baseline-offthread-compile=off ion/recover-objects.js",
+        "TIMEOUTS:"
+      ],
+      "stderr": []
+    }
+  ]
+}
