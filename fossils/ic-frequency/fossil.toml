@@ -1,0 +1,6 @@
+name = "ic-frequency"
+description = "IC stub attachment frequency by CacheKind"
+default_iterations = 10
+allow_failure = false
+
+[variants]
