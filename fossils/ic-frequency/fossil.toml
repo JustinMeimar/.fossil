@@ -7,6 +7,7 @@ allow_failure = false
 frequency = "analyses/parse_ic_freq.py"
 stub-size = "analyses/stub_size.py"
 churn = "analyses/churn.py"
+timeline = "analyses/timeline.py"
 
 [variants]
 octane-jit = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell -f run.js"]
