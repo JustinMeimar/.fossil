@@ -1,6 +1,13 @@
 name = "ic-frequency"
 description = "IC stub attachment frequency by CacheKind"
-default_iterations = 10
+default_iterations = 1
 allow_failure = false
 
+[analyze]
+frequency = "analyses/parse_ic_freq.py"
+stub-size = "analyses/stub_size.py"
+churn = "analyses/churn.py"
+
 [variants]
+octane-jit = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell -f run.js"]
+octane-aot = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell --aot-bl -f run.js"]
