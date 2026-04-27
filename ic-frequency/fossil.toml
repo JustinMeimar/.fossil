@@ -12,3 +12,4 @@ timeline = "analyses/timeline.py"
 [variants]
 octane-jit = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell -f run.js"]
 octane-aot = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell --aot-bl -f run.js"]
+octane-aot-ics = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell --aot-bl --enforce-aot-ics -f run.js"]
