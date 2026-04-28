@@ -1,0 +1,8 @@
+name = "jit-lifecycle"
+description = "JIT code lifecycle: tier transitions and deallocation over time"
+default_iterations = 10
+allow_failure = false
+
+[variables]
+
+[variants]
