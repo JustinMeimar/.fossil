@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-04-28T16:45:44",
+  "fossil": "jit-lifecycle",
+  "project": "spidermonkey",
+  "command": "export JS_AOT_INSTR=lifecycle && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell -f run.js",
+  "description": "JIT code lifecycle: tier transitions and deallocation over time",
+  "iterations": 1,
+  "variant": "octane-jit",
+  "git": {
+    "commit": "edf29b5",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
