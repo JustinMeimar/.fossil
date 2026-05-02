@@ -4,13 +4,12 @@ default_iterations = 2
 analyze = "analyses/parse_octane.py"
 
 [variables]
-pre = ["cd", "js/src/octane", "&&", "taskset", "-c", "2", "../../.././jsshell"]
-post = ["-f", "run.js"]
-aot = ["--no-ion", "--no-baseline", "--blinterp-eager"]
+PRE = "cd $OCTANE_DIR && taskset -c 2 $JSSHELL"
+AOT = "--no-ion --no-baseline --blinterp-eager"
 
 [variants]
-vm-only = ["$pre", "--no-jit-backend", "$post"]
-aot-interp = ["$pre", "$aot", "--aot-interp", "--cache-ir-stubs=off", "$post"]
-aot-interp-ics = ["$pre", "$aot", "--aot-interp", "--enforce-aot-ics", "$post"]
-aot-interp-sh = ["$pre", "$aot", "--aot-interp", "--aot-selfhosted", "--cache-ir-stubs=off", "$post"]
-aot-interp-sh-ics = ["$pre", "$aot", "--aot-bl", "--enforce-aot-ics", "$post"]
+vm-only = "$PRE --no-jit-backend -f run.js"
+aot-interp = "$PRE $AOT --aot-interp --cache-ir-stubs=off -f run.js"
+aot-interp-ics = "$PRE $AOT --aot-interp --enforce-aot-ics -f run.js"
+aot-interp-sh = "$PRE $AOT --aot-interp --aot-selfhosted --cache-ir-stubs=off -f run.js"
+aot-interp-sh-ics = "$PRE $AOT --aot-bl --enforce-aot-ics -f run.js"

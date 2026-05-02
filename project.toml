@@ -1,2 +1,7 @@
 name = "spidermonkey"
 description = "SpiderMonkey AOT benchmark configurations"
+
+[constants]
+FIREFOX = "/home/justin/spidermonkey/firefox"
+JSSHELL = "/home/justin/spidermonkey/firefox/jsshell"
+OCTANE_DIR = "/home/justin/spidermonkey/firefox/js/src/octane"

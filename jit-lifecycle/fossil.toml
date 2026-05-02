@@ -1,8 +1,13 @@
 name = "jit-lifecycle"
 description = "JIT code lifecycle: tier transitions and deallocation over time"
-default_iterations = 10
+default_iterations = 1
 allow_failure = false
 
-[variables]
+[analyze]
+summary = "analyses/summary.py"
+timeline = "analyses/timeline.py"
+tier-dist = "analyses/tier_dist.py"
 
 [variants]
+octane = "export JS_AOT_INSTR=lifecycle,ic && cd $OCTANE_DIR && taskset -c 2 $JSSHELL -f run.js"
+speedometer = "export JS_AOT_INSTR=lifecycle,ic && cd $FIREFOX && taskset -c 2 ./jsshell --file tests/speedometer-mini.js"

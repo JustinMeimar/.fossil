@@ -9,7 +9,10 @@ stub-size = "analyses/stub_size.py"
 churn = "analyses/churn.py"
 timeline = "analyses/timeline.py"
 
+[variables]
+OCTANE = "export JS_AOT_INSTR=ic && cd $OCTANE_DIR && taskset -c 2 $JSSHELL"
+
 [variants]
-octane-jit = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell -f run.js"]
-octane-aot = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell --aot-bl -f run.js"]
-octane-aot-ics = ["export JS_AOT_INSTR=1 && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../../jsshell --aot-bl --enforce-aot-ics -f run.js"]
+octane-jit = "$OCTANE -f run.js"
+octane-aot = "$OCTANE --aot-bl -f run.js"
+octane-aot-ics = "$OCTANE --aot-bl --enforce-aot-ics -f run.js"

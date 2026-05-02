@@ -1,0 +1,12 @@
+name = "speedometer"
+description = "Speedometer 3 browser benchmark via Raptor (single iteration)"
+default_iterations = 1
+allow_failure = true
+analyze = "analyses/parse_speedometer.py"
+
+[variables]
+RAPTOR = "MOZCONFIG=../mozconfigs/shell-release.mozconfig ./mach raptor -t speedometer3 --app firefox --browser-cycles 1 --page-cycles 1"
+RESULT = "cat testing/mozharness/build/raptor.json"
+
+[variants]
+release = "$RAPTOR --binary $FIREFOX/build-browser-release/dist/bin/firefox >/dev/null 2>/dev/null ; $RESULT"
