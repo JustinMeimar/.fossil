@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-02T14:07:20",
+  "fossil": "octane",
+  "project": "spidermonkey",
+  "command": "cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 ../../.././jsshell --no-ion --no-baseline --blinterp-eager --aot-interp --cache-ir-stubs=off -f run.js",
+  "description": "Octane 2.0 steady-state JS throughput",
+  "iterations": 2,
+  "variant": "aot-interp",
+  "git": {
+    "commit": "d48213b",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}

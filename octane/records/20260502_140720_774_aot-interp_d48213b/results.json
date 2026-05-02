@@ -1,0 +1,62 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 144378928,
+      "exit_code": 0,
+      "stdout": [
+        "Richards: 234",
+        "DeltaBlue: 289",
+        "Crypto: 269",
+        "RayTrace: 730",
+        "EarleyBoyer: 1067",
+        "RegExp: 429",
+        "Splay: 1644",
+        "SplayLatency: 6605",
+        "NavierStokes: 444",
+        "PdfJS: 2172",
+        "Mandreel: 187",
+        "MandreelLatency: 1265",
+        "Gameboy: 1465",
+        "CodeLoad: 36508",
+        "Box2D: 944",
+        "zlib: 93809",
+        "Typescript: 4247",
+        "----",
+        "Score (version 9): 1400"
+      ],
+      "stderr": [
+        "[AOT] Baseline interpreter loaded from AOT container."
+      ]
+    },
+    {
+      "iteration": 2,
+      "wall_time_us": 141684154,
+      "exit_code": 0,
+      "stdout": [
+        "Richards: 217",
+        "DeltaBlue: 275",
+        "Crypto: 261",
+        "RayTrace: 772",
+        "EarleyBoyer: 1085",
+        "RegExp: 444",
+        "Splay: 1769",
+        "SplayLatency: 7384",
+        "NavierStokes: 429",
+        "PdfJS: 2192",
+        "Mandreel: 191",
+        "MandreelLatency: 1273",
+        "Gameboy: 1514",
+        "CodeLoad: 36692",
+        "Box2D: 1003",
+        "zlib: 96231",
+        "Typescript: 4624",
+        "----",
+        "Score (version 9): 1428"
+      ],
+      "stderr": [
+        "[AOT] Baseline interpreter loaded from AOT container."
+      ]
+    }
+  ]
+}
