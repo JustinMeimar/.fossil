@@ -1,0 +1,17 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 927073,
+      "exit_code": 1,
+      "stdout": [
+        "Setting up node for browsertime...",
+        "Node v22+ found at: /nix/store/v2210ar51jddnrcx46m53ivv9palc26m-nodejs-24.14.0/bin/node",
+        "Using browsertime version 25.1.0 from https://github.com/sitespeedio/browsertime/tarball/2793b2eca7f8ab74ce6ea9cd57c0f512cefe774e",
+        "Error writing to Raptor Mozharness config file /home/justin/spidermonkey/firefox/obj-x86_64-pc-linux-gnu/testing/raptor-in_tree_conf.json:[Errno 2] No such file or directory: '/home/justin/spidermonkey/firefox/obj-x86_64-pc-linux-gnu/testing/raptor-in_tree_conf.json'",
+        "FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "stderr": []
+    }
+  ]
+}
