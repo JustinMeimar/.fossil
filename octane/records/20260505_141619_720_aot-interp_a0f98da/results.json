@@ -1,0 +1,33 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 140290378,
+      "exit_code": 0,
+      "stdout": [
+        "Richards: 228",
+        "DeltaBlue: 282",
+        "Crypto: 271",
+        "RayTrace: 775",
+        "EarleyBoyer: 1150",
+        "RegExp: 441",
+        "Splay: 1734",
+        "SplayLatency: 7026",
+        "NavierStokes: 449",
+        "PdfJS: 2229",
+        "Mandreel: 191",
+        "MandreelLatency: 1258",
+        "Gameboy: 1496",
+        "CodeLoad: 36121",
+        "Box2D: 978",
+        "zlib: 93237",
+        "Typescript: 4559",
+        "----",
+        "Score (version 9): 1433"
+      ],
+      "stderr": [
+        "[AOT] Baseline interpreter loaded from AOT container."
+      ]
+    }
+  ]
+}
