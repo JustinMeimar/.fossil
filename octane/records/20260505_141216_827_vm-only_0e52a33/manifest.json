@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-05T14:12:16",
+  "fossil": "octane",
+  "project": "spidermonkey",
+  "command": "cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/jsshell --no-jit-backend -f run.js",
+  "description": "Octane 2.0 steady-state JS throughput",
+  "iterations": 2,
+  "variant": "vm-only",
+  "git": {
+    "commit": "0e52a33",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
