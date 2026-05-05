@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-05T11:05:42",
+  "fossil": "speedometer",
+  "project": "spidermonkey",
+  "command": "MOZ_DISABLE_CONTENT_SANDBOX=1 JIT_OPTION_disableJitBackend=true MOZCONFIG=../mozconfigs/shell-release.mozconfig ./mach raptor -t speedometer3 --app firefox --browser-cycles 1 --page-cycles 1 --binary $FIREFOX/build-browser-release/dist/bin/firefox >/dev/null 2>/dev/null ; cat testing/mozharness/build/raptor.json",
+  "description": "Speedometer 3 browser benchmark via Raptor (single iteration)",
+  "iterations": 1,
+  "variant": "vm-only",
+  "git": {
+    "commit": "02c1a84",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
