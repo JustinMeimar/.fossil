@@ -1,6 +1,6 @@
 name = "octane"
 description = "Octane 2.0 steady-state JS throughput"
-default_iterations = 2
+default_iterations = 1
 analyze = "analyses/parse_octane.py"
 
 [variables]
@@ -13,3 +13,7 @@ aot-interp = "$PRE $AOT --aot-interp --cache-ir-stubs=off -f run.js"
 aot-interp-ics = "$PRE $AOT --aot-interp --enforce-aot-ics -f run.js"
 aot-interp-sh = "$PRE $AOT --aot-interp --aot-selfhosted --cache-ir-stubs=off -f run.js"
 aot-interp-sh-ics = "$PRE $AOT --aot-bl --enforce-aot-ics -f run.js"
+
+[figures.summary]
+analysis = "octane"
+script = "figures/summary.py"
