@@ -1,0 +1,14 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 873237,
+      "exit_code": 1,
+      "stdout": [
+        "Tests have been disabled with --disable-tests.",
+        "Remove the flag, and re-compile to enable tests."
+      ],
+      "stderr": []
+    }
+  ]
+}
