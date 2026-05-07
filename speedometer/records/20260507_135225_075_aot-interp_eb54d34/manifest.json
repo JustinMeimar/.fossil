@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-07T13:52:25",
+  "fossil": "speedometer",
+  "project": "spidermonkey",
+  "command": "MOZ_DISABLE_CONTENT_SANDBOX=1 JIT_OPTION_baselineInterpreterWarmUpThreshold=0 JIT_OPTION_useAOTBaseline=true JIT_OPTION_useAOTInterp=true JIT_OPTION_useAOTSelfHosted=true JIT_OPTION_baselineJit=false JIT_OPTION_ion=false JIT_OPTION_disableCacheIR=true MOZCONFIG=../mozconfigs/browser-release-aot.mozconfig ./mach raptor -t speedometer3 --app firefox --browser-cycles 1 --page-cycles 1 --binary /home/justin/spidermonkey/firefox/build-browser-release-aot/dist/bin/firefox 1>&2 && cat testing/mozharness/build/raptor.json",
+  "description": "Speedometer 3 browser benchmark via Raptor (single iteration)",
+  "iterations": 3,
+  "variant": "aot-interp",
+  "git": {
+    "commit": "eb54d34",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
