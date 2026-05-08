@@ -1,0 +1,25 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 2493,
+      "exit_code": 0,
+      "stdout": "hello",
+      "stderr": ""
+    },
+    {
+      "iteration": 2,
+      "wall_time_us": 1697,
+      "exit_code": 0,
+      "stdout": "hello",
+      "stderr": ""
+    },
+    {
+      "iteration": 3,
+      "wall_time_us": 1636,
+      "exit_code": 0,
+      "stdout": "hello",
+      "stderr": ""
+    }
+  ]
+}
