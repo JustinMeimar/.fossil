@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-09T19:09:21",
+  "fossil": "ic-frequency",
+  "project": "spidermonkey",
+  "command": "export JS_AOT_INSTR=ic && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --aot-bl --enforce-aot-ics -f run.js",
+  "description": "IC stub attachment frequency by CacheKind",
+  "iterations": 1,
+  "variant": "octane-aot-ics",
+  "git": {
+    "commit": "1a42739",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
