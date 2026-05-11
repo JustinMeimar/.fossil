@@ -1,0 +1,68 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 119352329,
+      "exit_code": 0,
+      "stdout": [
+        "Richards: 1359",
+        "DeltaBlue: 1623",
+        "Crypto: 1048",
+        "RayTrace: 3622",
+        "EarleyBoyer: 6065",
+        "RegExp: 1950",
+        "Splay: 6584",
+        "SplayLatency: 12245",
+        "NavierStokes: 1822",
+        "PdfJS: 8383",
+        "Mandreel: 1043",
+        "MandreelLatency: 6057",
+        "Gameboy: 8419",
+        "CodeLoad: 36236",
+        "Box2D: 5259",
+        "zlib: 2091",
+        "Typescript: 19113",
+        "----",
+        "Score (version 9): 4256"
+      ],
+      "stderr": [
+        "aot-load component=interp us=7 bytes=19430",
+        "aot-load component=ics us=126 count=1058",
+        "aot-load component=selfhosted us=21 bytes=1080 hash=2240796220",
+        "aot-load component=selfhosted us=21 bytes=1329 hash=1006869426"
+      ]
+    },
+    {
+      "iteration": 2,
+      "wall_time_us": 120934864,
+      "exit_code": 0,
+      "stdout": [
+        "Richards: 1319",
+        "DeltaBlue: 1513",
+        "Crypto: 1072",
+        "RayTrace: 3626",
+        "EarleyBoyer: 6073",
+        "RegExp: 1863",
+        "Splay: 6798",
+        "SplayLatency: 12252",
+        "NavierStokes: 1996",
+        "PdfJS: 8605",
+        "Mandreel: 1032",
+        "MandreelLatency: 5970",
+        "Gameboy: 8549",
+        "CodeLoad: 35922",
+        "Box2D: 5194",
+        "zlib: 2038",
+        "Typescript: 19200",
+        "----",
+        "Score (version 9): 4251"
+      ],
+      "stderr": [
+        "aot-load component=interp us=7 bytes=19430",
+        "aot-load component=ics us=130 count=1058",
+        "aot-load component=selfhosted us=33 bytes=1080 hash=2240796220",
+        "aot-load component=selfhosted us=22 bytes=1329 hash=1006869426"
+      ]
+    }
+  ]
+}
