@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-11T14:23:58",
+  "fossil": "ic-frequency",
+  "project": "spidermonkey",
+  "command": "for f in /home/justin/spidermonkey/firefox/third_party/webkit/PerformanceTests/SunSpider/sunspider-0.9.1/*.js; do case $f in *driver*) continue;; esac; export JS_AOT_INSTR=ic && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js -f \"$f\"; done",
+  "description": "IC stub distribution across benchmarks",
+  "iterations": 1,
+  "variant": "sunspider",
+  "git": {
+    "commit": "ecf2cc1",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
