@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-11T12:25:11",
+  "fossil": "startup-timing",
+  "project": "spidermonkey",
+  "command": "export JS_AOT_INSTR=timing && cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --no-ion --no-baseline --blinterp-eager --no-asmjs -f run.js",
+  "description": "AOT load vs runtime JIT generation startup latency",
+  "iterations": 2,
+  "variant": "runtime-baseline",
+  "git": {
+    "commit": "a817b3f",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
