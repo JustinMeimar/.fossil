@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-11T14:22:22",
+  "fossil": "ic-frequency",
+  "project": "spidermonkey",
+  "command": "cd /home/justin/spidermonkey/firefox/js/src/octane && export JS_AOT_INSTR=ic && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js -f run.js",
+  "description": "IC stub distribution across benchmarks",
+  "iterations": 1,
+  "variant": "octane",
+  "git": {
+    "commit": "8262b97",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
