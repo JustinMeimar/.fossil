@@ -1,0 +1,31 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 122093612,
+      "exit_code": 0,
+      "stdout": [
+        "Richards: 1347",
+        "DeltaBlue: 1656",
+        "Crypto: 1040",
+        "RayTrace: 3271",
+        "EarleyBoyer: 5258",
+        "RegExp: 1894",
+        "Splay: 6593",
+        "SplayLatency: 12714",
+        "NavierStokes: 1870",
+        "PdfJS: 7759",
+        "Mandreel: 1018",
+        "MandreelLatency: 5496",
+        "Gameboy: 8543",
+        "CodeLoad: 34909",
+        "Box2D: 5194",
+        "zlib: 2063",
+        "Typescript: 17986",
+        "----",
+        "Score (version 9): 4130"
+      ],
+      "stderr": []
+    }
+  ]
+}
