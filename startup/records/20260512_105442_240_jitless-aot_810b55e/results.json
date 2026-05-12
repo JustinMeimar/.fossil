@@ -1,0 +1,43 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 621608618,
+      "exit_code": 0,
+      "stdout": [
+        "{",
+        "  \"results\": [",
+        "    {",
+        "      \"command\": \"cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --no-ion --no-baseline --blinterp-eager --no-asmjs --aot-bl --enforce-aot-ics -f run.js\",",
+        "      \"mean\": 204.19892283730002,",
+        "      \"stddev\": 11.379769504539848,",
+        "      \"median\": 204.19892283730002,",
+        "      \"user\": 105.18714258,",
+        "      \"system\": 0.38481078,",
+        "      \"min\": 196.1522106523,",
+        "      \"max\": 212.2456350223,",
+        "      \"times\": [",
+        "        212.2456350223,",
+        "        196.1522106523",
+        "      ],",
+        "      \"memory_usage_byte\": [",
+        "        675270656,",
+        "        675270656",
+        "      ],",
+        "      \"exit_codes\": [",
+        "        0,",
+        "        0",
+        "      ]",
+        "    }",
+        "  ]",
+        "}"
+      ],
+      "stderr": [
+        "Benchmark 1: cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --no-ion --no-baseline --blinterp-eager --no-asmjs --aot-bl --enforce-aot-ics -f run.js",
+        "  Time (mean ± σ):     204.199 s ± 11.380 s    [User: 105.187 s, System: 0.385 s]",
+        "  Range (min … max):   196.152 s … 212.246 s    2 runs",
+        " "
+      ]
+    }
+  ]
+}
