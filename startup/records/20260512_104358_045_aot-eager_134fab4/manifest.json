@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "timestamp": "2026-05-12T10:43:58",
+  "fossil": "startup",
+  "project": "spidermonkey",
+  "command": "hyperfine --warmup 1 --runs 2 --export-json /tmp/fossil-hf.json 'cd /home/justin/spidermonkey/firefox/js/src/octane && /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --blinterp-eager --baseline-eager --aot-bl --enforce-aot-ics -f run.js' 1>&2 && cat /tmp/fossil-hf.json",
+  "description": "Cold-start process timing via hyperfine: --baseline-eager AOT delta",
+  "iterations": 1,
+  "variant": "aot-eager",
+  "git": {
+    "commit": "134fab4",
+    "branch": "main"
+  },
+  "cpu": {
+    "pinned_core": "2",
+    "governor": "powersave",
+    "boost": true
+  },
+  "kernel": "7.0.0"
+}
