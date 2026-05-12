@@ -1,0 +1,43 @@
+{
+  "observations": [
+    {
+      "iteration": 1,
+      "wall_time_us": 605633492,
+      "exit_code": 0,
+      "stdout": [
+        "{",
+        "  \"results\": [",
+        "    {",
+        "      \"command\": \"cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --no-ion --no-baseline --blinterp-eager --no-asmjs -f run.js\",",
+        "      \"mean\": 202.09193469383996,",
+        "      \"stddev\": 2.0221310345810095,",
+        "      \"median\": 202.09193469383996,",
+        "      \"user\": 100.31935686,",
+        "      \"system\": 0.4199301,",
+        "      \"min\": 200.66207212683997,",
+        "      \"max\": 203.52179726083997,",
+        "      \"times\": [",
+        "        203.52179726083997,",
+        "        200.66207212683997",
+        "      ],",
+        "      \"memory_usage_byte\": [",
+        "        641015808,",
+        "        678285312",
+        "      ],",
+        "      \"exit_codes\": [",
+        "        0,",
+        "        0",
+        "      ]",
+        "    }",
+        "  ]",
+        "}"
+      ],
+      "stderr": [
+        "Benchmark 1: cd /home/justin/spidermonkey/firefox/js/src/octane && taskset -c 2 /home/justin/spidermonkey/firefox/build-shell-release-aot/dist/bin/js --no-ion --no-baseline --blinterp-eager --no-asmjs -f run.js",
+        "  Time (mean ± σ):     202.092 s ±  2.022 s    [User: 100.319 s, System: 0.420 s]",
+        "  Range (min … max):   200.662 s … 203.522 s    2 runs",
+        " "
+      ]
+    }
+  ]
+}
