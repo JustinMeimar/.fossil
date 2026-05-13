@@ -7,7 +7,9 @@ failures = []
 timeouts = []
 
 section = None
-for line in obs.get("stdout", []):
+stdout = obs.get("stdout", [])
+lines = stdout if isinstance(stdout, list) else stdout.splitlines()
+for line in lines:
     if line == "FAILURES:":
         section = "failures"
         continue

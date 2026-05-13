@@ -11,7 +11,9 @@ ic_attaches = 0
 ic_detaches = 0
 ic_bytes = 0
 
-for line in obs.get("stderr", []):
+stderr = obs.get("stderr", [])
+lines = stderr if isinstance(stderr, list) else stderr.splitlines()
+for line in lines:
     m = re.match(r'^jit-compile tier=(\w+) bytes=(\d+)', line)
     if m:
         tier = m.group(1)

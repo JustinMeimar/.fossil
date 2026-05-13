@@ -1,18 +1,34 @@
 name = "ic-frequency"
-description = "IC stub attachment frequency by CacheKind"
+description = "IC stub distribution across benchmarks"
 default_iterations = 1
 allow_failure = false
 
 [analyze]
 frequency = "analyses/parse_ic_freq.py"
+pareto = "analyses/pareto.py"
+cdf = "analyses/cdf.py"
 stub-size = "analyses/stub_size.py"
 churn = "analyses/churn.py"
 timeline = "analyses/timeline.py"
+overlap = "analyses/overlap.py"
+
+[figures.pareto-cdf]
+analysis = "cdf"
+script = "figures/pareto_cdf.py"
+
+[figures.stub-sizes]
+analysis = "stub-size"
+script = "figures/stub_sizes.py"
+
+[figures.overlap]
+analysis = "overlap"
+script = "figures/overlap.py"
 
 [variables]
-OCTANE = "export JS_AOT_INSTR=ic && cd $OCTANE_DIR && taskset -c 2 $JSSHELL"
+IC = "export JS_AOT_INSTR=ic && taskset -c 2"
+RAPTOR = "-t speedometer3 --app firefox --browser-cycles 1 --page-cycles 1"
 
 [variants]
-octane-jit = "$OCTANE -f run.js"
-octane-aot = "$OCTANE --aot-bl -f run.js"
-octane-aot-ics = "$OCTANE --aot-bl --enforce-aot-ics -f run.js"
+octane = "cd @OCTANE_DIR && $IC @JSSHELL -f run.js"
+sunspider = "for f in @SUNSPIDER_DIR/*.js; do case $f in *driver*) continue;; esac; $IC @JSSHELL -f \"$f\"; done"
+speedometer = "cd @FIREFOX && @SANDBOX JS_AOT_INSTR=ic @MC_AOT ./mach raptor $RAPTOR --binary @BIN_AOT 1>&2 && cat testing/mozharness/build/raptor.json"

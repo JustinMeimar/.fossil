@@ -3,7 +3,9 @@ import json, sys, re
 
 obs = json.load(sys.stdin)
 metrics = {}
-for line in obs.get("stdout", []):
+stdout = obs.get("stdout", [])
+lines = stdout if isinstance(stdout, list) else stdout.splitlines()
+for line in lines:
     if m := re.match(r'^(\w[\w\s]*\w)\s*:\s*([\d.]+)\s*$', line):
         metrics[m.group(1).lower().replace(" ", "_")] = float(m.group(2))
     elif m := re.match(r'^Score\s*\(version \d+\)\s*:\s*(\d+)', line):

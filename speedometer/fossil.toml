@@ -1,27 +1,22 @@
 name = "speedometer"
 description = "Speedometer 3 browser benchmark via Raptor (single iteration)"
-default_iterations = 1
-allow_failure = true
-analyze = "analyses/parse_speedometer.py"
+default_iterations = 3
+allow_failure = false
+[analyze]
+speedometer = "analyses/parse_speedometer.py"
 
 [variables]
-MC_RELEASE = "MOZCONFIG=../mozconfigs/browser-release.mozconfig"
-MC_AOT = "MOZCONFIG=../mozconfigs/browser-release-aot.mozconfig"
 RAPTOR = "-t speedometer3 --app firefox --browser-cycles 1 --page-cycles 1"
 RESULT = "cat testing/mozharness/build/raptor.json"
-BIN_RELEASE = "$FIREFOX/build-browser-release/dist/bin/firefox"
-BIN_AOT = "$FIREFOX/build-browser-release-aot/dist/bin/firefox"
-SANDBOX = "MOZ_DISABLE_CONTENT_SANDBOX=1"
-BLINTERP_EAGER = "JIT_OPTION_baselineInterpreterWarmUpThreshold=0"
-NO_CACHEIR = "JIT_OPTION_disableCacheIR=true"
-NO_BL_ION = "JIT_OPTION_baselineJit=false JIT_OPTION_ion=false"
-AOT_ENV = "$SANDBOX $BLINTERP_EAGER JIT_OPTION_useAOTBaseline=true JIT_OPTION_useAOTInterp=true JIT_OPTION_useAOTSelfHosted=true"
-AOT_ICS_ENV = "$AOT_ENV JIT_OPTION_enableAOTICs=true"
 
 [variants]
-release = "$MC_RELEASE ./mach raptor $RAPTOR --binary $BIN_RELEASE && $RESULT"
-vm-only = "$SANDBOX JIT_OPTION_disableJitBackend=true $MC_RELEASE ./mach raptor $RAPTOR --binary $BIN_RELEASE && $RESULT"
-aot-interp = "$AOT_ENV $NO_BL_ION $NO_CACHEIR $MC_AOT ./mach raptor $RAPTOR --binary $BIN_AOT && $RESULT"
-aot-interp-ics = "$AOT_ENV $NO_BL_ION $MC_AOT ./mach raptor $RAPTOR --binary $BIN_AOT && $RESULT"
-aot-interp-sh = "$AOT_ENV $NO_BL_ION $NO_CACHEIR $MC_AOT ./mach raptor $RAPTOR --binary $BIN_AOT && $RESULT"
-aot-interp-sh-ics = "$AOT_ICS_ENV $MC_AOT ./mach raptor $RAPTOR --binary $BIN_AOT && $RESULT"
+release = "@MC_RELEASE ./mach raptor $RAPTOR --binary @BIN_RELEASE 1>&2 && $RESULT"
+vm-only = "@SANDBOX JIT_OPTION_disableJitBackend=true @MC_AOT ./mach raptor $RAPTOR --binary @BIN_AOT 1>&2 && $RESULT"
+aot-interp = "@AOT_INTERP_ENV @NO_CACHEIR_ENV @MC_AOT ./mach raptor $RAPTOR --binary @BIN_AOT 1>&2 && $RESULT"
+aot-interp-ics = "@AOT_INTERP_ENV @AOT_IC_ENV @MC_AOT ./mach raptor $RAPTOR --binary @BIN_AOT 1>&2 && $RESULT"
+aot-interp-sh = "@AOT_INTERP_ENV JIT_OPTION_useAOTSelfHosted=true @NO_CACHEIR_ENV @MC_AOT ./mach raptor $RAPTOR --binary @BIN_AOT 1>&2 && $RESULT"
+aot-interp-sh-ics = "@AOT_INTERP_ENV JIT_OPTION_useAOTSelfHosted=true @AOT_IC_ENV @MC_AOT ./mach raptor $RAPTOR --binary @BIN_AOT 1>&2 && $RESULT"
+
+[figures.bar-chart]
+analysis = "speedometer"
+script = "figures/bar_chart.py"

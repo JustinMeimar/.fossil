@@ -2,9 +2,8 @@
 import json, sys
 
 obs = json.load(sys.stdin)
-stdout = obs.get("stdout", [])
-
-raptor = json.loads("\n".join(stdout))
+stdout = obs.get("stdout", "")
+raptor = json.loads("\n".join(stdout) if isinstance(stdout, list) else stdout)
 subtests = raptor["suites"][0]["subtests"]
 
 lookup = {s["name"]: s for s in subtests}

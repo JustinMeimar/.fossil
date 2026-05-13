@@ -1,19 +1,23 @@
 name = "octane"
 description = "Octane 2.0 steady-state JS throughput"
 default_iterations = 1
-analyze = "analyses/parse_octane.py"
+[analyze]
+octane = "analyses/parse_octane.py"
 
 [variables]
-PRE = "cd $OCTANE_DIR && taskset -c 2 $JSSHELL"
-AOT = "--no-ion --no-baseline --blinterp-eager"
+PRE = "cd @OCTANE_DIR && taskset -c 2 @JSSHELL"
 
 [variants]
-vm-only = "$PRE --no-jit-backend -f run.js"
-aot-interp = "$PRE $AOT --aot-interp --cache-ir-stubs=off -f run.js"
-aot-interp-ics = "$PRE $AOT --aot-interp --enforce-aot-ics -f run.js"
-aot-interp-sh = "$PRE $AOT --aot-interp --aot-selfhosted --cache-ir-stubs=off -f run.js"
-aot-interp-sh-ics = "$PRE $AOT --aot-bl --enforce-aot-ics -f run.js"
+vm-only = "$PRE @jitless -f run.js"
+aot-interp = "$PRE @AOT_SHELL_FLAGS @aot-interp -f run.js"
+aot-interp-ics = "$PRE @AOT_SHELL_FLAGS @aot-interp-ics -f run.js"
+aot-interp-sh = "$PRE @AOT_SHELL_FLAGS @aot-interp-sh -f run.js"
+aot-interp-sh-ics = "$PRE @AOT_SHELL_FLAGS @aot-interp-sh-ics -f run.js"
 
-[figures.summary]
+[figures.bar-chart]
 analysis = "octane"
-script = "figures/summary.py"
+script = "figures/bar_chart.py"
+
+[figures.violin]
+analysis = "octane"
+script = "figures/violin.py"

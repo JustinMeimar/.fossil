@@ -5,7 +5,9 @@ obs = json.load(sys.stdin)
 attaches = {}
 detaches = {}
 
-for line in obs.get("stderr", []):
+stderr = obs.get("stderr", [])
+lines = stderr if isinstance(stderr, list) else stderr.splitlines()
+for line in lines:
     m = re.match(r'^ic-attach kind=(\w+)', line)
     if m:
         kind = m.group(1)

@@ -14,7 +14,9 @@ import json, sys, re
 obs = json.load(sys.stdin)
 events = []
 
-for line in obs.get("stderr", []):
+stderr = obs.get("stderr", [])
+lines = stderr if isinstance(stderr, list) else stderr.splitlines()
+for line in lines:
     m = re.match(r'^jit-compile tier=(\w+) bytes=(\d+) script=(.+):(\d+)', line)
     if m:
         events.append({
@@ -44,12 +46,12 @@ for line in obs.get("stderr", []):
             "kind": m.group(1),
         })
         continue
-    m = re.match(r'^ic-detach kind=(\w+) code=(\d+)', line)
+    m = re.match(r'^ic-detach kind=(\w+)', line)
     if m:
         events.append({
             "action": "ic-detach",
             "tier": "ic",
-            "bytes": int(m.group(2)),
+            "bytes": 0,
             "kind": m.group(1),
         })
 
